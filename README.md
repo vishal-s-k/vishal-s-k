@@ -4,11 +4,11 @@ I build web tools for small businesses. I’m also experimenting with local AI a
 
 ## Featured projects
 
-### [Doggy Town · Website quotation planner](https://github.com/vishal-s-k/doggy-town-quotation)
+### LandX · Construction and legal services
 
-What does it cost to let customers reschedule a booking themselves? Select that option in the planner and it automatically includes the customer portal and live availability checks in the quote. The estimate updates as you change the scope.
+I’m building LandX for a client in Tamil Nadu. The website brings construction and legal services together and explains both in plain language.
 
-`JavaScript` `HTML` `CSS` · [View the pricing logic](https://github.com/vishal-s-k/doggy-town-quotation/blob/1d7680dbf005604e0744a45ac836ce24c1239870/index.html#L76-L80)
+*Client project · Source code is private*
 
 ### [Simple Social](https://github.com/vishal-s-k/social)
 
@@ -23,7 +23,7 @@ In this early Django project, people can create groups, join them and publish po
 
 ## GitHub activity
 
-[Public repositories](https://github.com/vishal-s-k?tab=repositories) · [Planner commits](https://github.com/vishal-s-k/doggy-town-quotation/commits/main/) · [Simple Social commits](https://github.com/vishal-s-k/social/commits/master/)
+[Public repositories](https://github.com/vishal-s-k?tab=repositories) · [Simple Social commits](https://github.com/vishal-s-k/social/commits/master/)
 
 ---
 
