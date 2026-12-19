@@ -1,20 +1,34 @@
 ![Vishal S K — Independent product builder](./profile.svg)
 
-I build web tools for small businesses. I’m also experimenting with local AI and Blender to see how much of an animated explainer I can produce on a single desktop.
+I’m Vishal, a freelance web developer with a background in business development and security research. I build websites for small businesses and explore how AI can help with everyday work, from writing code to producing animations.
 
-## Featured projects
+## Featured work
 
 ### LandX · Construction and legal services
 
 I’m building LandX for a client in Tamil Nadu. The website brings construction and legal services together and explains both in plain language.
 
-*Client project · Source code is private*
+*Freelance project · Private source code*
 
-### [Simple Social](https://github.com/vishal-s-k/social)
+### [Coterie](https://github.com/vishal-s-k/social) · Community website
 
-In this early Django project, people can create groups, join them and publish posts. I used Django’s query filters to make sure members can only delete their own posts.
+I built Coterie as a place for people to form groups around shared interests and publish posts. The [group membership code](https://github.com/vishal-s-k/social/blob/master/simple_social_clone/simplesocial/groups/views.py) handles joining and leaving, while the [post permissions](https://github.com/vishal-s-k/social/blob/master/simple_social_clone/simplesocial/posts/views.py) limit deletion to the author.
 
-`Python` `Django` · [Group membership](https://github.com/vishal-s-k/social/blob/master/simple_social_clone/simplesocial/groups/views.py) · [Post permissions](https://github.com/vishal-s-k/social/blob/master/simple_social_clone/simplesocial/posts/views.py)
+`Python` `Django` `JavaScript` `Bootstrap`
+
+### Tappy Plane · Destination Gliese 581-G
+
+I built an arcade flight game in which players pilot a plane, jet or spaceship on a journey to a distant planet.
+
+`Unity` `C#`
+
+## Professional background
+
+- **Business development** · At Shanvatech, I manage client relationships and recruitment partnerships as General Manager, Strategic Business Relations. I previously worked in cybersecurity sales at CyberDisti.
+- **Security research** · I participate in Bugcrowd programs as a freelance security researcher, with a focus on vulnerability assessment and responsible disclosure.
+- **Web development** · At Aristocrat Designs, I turned client briefs into wireframes and built interfaces with JavaScript, HTML and CSS.
+
+I hold a bachelor’s degree in Computer Engineering from Hindusthan College of Engineering and Technology.
 
 ## On my desktop
 
@@ -23,8 +37,8 @@ In this early Django project, people can create groups, join them and publish po
 
 ## GitHub activity
 
-[Public repositories](https://github.com/vishal-s-k?tab=repositories) · [Simple Social commits](https://github.com/vishal-s-k/social/commits/master/)
+[Public repositories](https://github.com/vishal-s-k?tab=repositories) · [Coterie commits](https://github.com/vishal-s-k/social/commits/master/)
 
 ---
 
-Working on local AI, creative coding or a small business tool? [Connect on LinkedIn](https://www.linkedin.com/in/vishal-s-k/) or [start a public conversation on GitHub](https://github.com/vishal-s-k/vishal-s-k/issues/new).
+[Connect on LinkedIn](https://www.linkedin.com/in/vishal-s-k/) for freelance enquiries or [start a public conversation on GitHub](https://github.com/vishal-s-k/vishal-s-k/issues/new).
